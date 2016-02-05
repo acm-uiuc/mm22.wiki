@@ -1,7 +1,7 @@
 # Needed 
 * 600x600 background image (to reflect the map's boundaries, add pillars/rocks)
-* 40x40 sprites for characters 
-        Each character sprite should have two different images, one for each of the 2 teams
+* 40x40 sprites for characters
+* * Each character sprite should have two different images, one for each of the 2 teams
 * 40x40 sprites for buffs and debuffs (I figure a blue, green, or red circle with low alpha)
 * Sprites for spells (not sure on dimensions, but I think 40x40 will be the biggest)
 
