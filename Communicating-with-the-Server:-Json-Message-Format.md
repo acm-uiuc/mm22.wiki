@@ -14,10 +14,20 @@ In return, you will be sent
 Every other message after should be in the following format
 
     {"id": 'id number for your team',
-     "characters": ["list of action jsons"]}
+     "actions": ["list of actions"]}
 
-Action json's look like
+There are different kinds of action jsons:
 
-    {"charId": "id of your character",
-     "action": {"
+    {"characterId": "id of character doing action",
+     "action": "move",
+     "target": (tuple of x, y position)}
+
+    {"characterId": "id of character doing action",
+     "action": "attack",
+     "target": "id of character to attack"}
+
+    {"characterId": "id of character doing action",
+     "action": "cast",
+     "target": "id of character to cast spell on (if no specified, defaults to self)",
+     "spellId": }
 
