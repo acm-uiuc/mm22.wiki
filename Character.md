@@ -1,1 +1,0 @@
-Each Character has the following attributes or stats.
