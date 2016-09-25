@@ -1,12 +1,16 @@
 This page will have just an overview of each class, for more specific detail, see src\game\game_constants.py
 
 ## Archer
+
 * High Damage
 * High Range
+
 ### Abilities
+
 * Crowd Control Break - Removes Stunned, Silenced, Rooted
 * Reduce Armor - Reduces the armor by 10 of a player for 4 turns
 * Sprint - Adds one to movement speed for 2 turns
+
 ## Assassin
 * Low Health
 * Low Armor
