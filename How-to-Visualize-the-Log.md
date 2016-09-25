@@ -1,0 +1,1 @@
+We provide a web visualizer for the log.json so it is easier to see what is happening.
