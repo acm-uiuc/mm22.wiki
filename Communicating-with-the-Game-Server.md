@@ -13,7 +13,7 @@ In return, you will be sent
 
 Every other message after should be in the following format
 
-    {"Id": 'id number for your team',
+    {"TeamName": 'id number for your team',
      "Actions": ["list of actions"]}
 
 There are different kinds of action jsons:
