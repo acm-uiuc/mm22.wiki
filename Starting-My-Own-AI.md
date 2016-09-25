@@ -1,0 +1,3 @@
+After making sure everything works, you should start writing your own AI. First go to `test-clients` in the top direct, and copy the folder python and rename it. Inside that folder, take a look and start editing test_client.py. That should be it!
+
+Remember when running gamerunner, run `python2 gamerunner.py -c (Your AI folder Name in test-clients)`
