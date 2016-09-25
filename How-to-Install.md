@@ -4,6 +4,8 @@
 
 ## Linux
 
+Should be all good to go!
+
 ## Windows
 
 Set up your path variable if you haven't
