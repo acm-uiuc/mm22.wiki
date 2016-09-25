@@ -26,6 +26,7 @@ This page will have just an overview of each class, for more specific detail, se
 
 ## Druid
 
+
 * High Health
 * Low Damage
 * Great Crowd Control
@@ -79,13 +80,18 @@ This page will have just an overview of each class, for more specific detail, se
 * High Health
 * High Damage
 * Low Armor
-### Abilities"     : [ 0,1,15 ] #short cd stun, self armor buf
+
+### Abilities
+
 * Crowd Control Break - Removes Stunned, Silenced, Rooted
 * Stun - Stun a player for a short time
 * Armor Buff - Increase this chracters armor
+
 ## Wizard
+
 * Low Armor
-### Abilities"     : [ 0,9,10 ] #damage spell, long cd stu
+
+### Abilities
 * Crowd Control Break - Removes Stunned, Silenced, Rooted
 * Frostbolt - High damage spell
 * Deep freeze - Stun another player for a short duration
