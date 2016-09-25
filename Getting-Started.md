@@ -1,0 +1,1 @@
+Here is list/order of things you should do before starting to write your AI!
