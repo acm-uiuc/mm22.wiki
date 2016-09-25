@@ -1,6 +1,6 @@
 This page will have just an overview of each class, for more specific detail, see src\game\game_constants.py
 
-## Archer
+# Archer
 
 * High Damage
 * High Range
