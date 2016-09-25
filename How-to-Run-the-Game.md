@@ -1,1 +1,3 @@
-In order to run the game
+Any interaction with running the game will happen with **gamerunner.py** in the top mm22 directory. You should always be in this same directory when running gamerunner.
+
+Just to start off, you should run `python2 gamerunner.py`, this will run the game with two default clients. You should see a new folder called **gamerunner**, it will have a file inside called log.json. This is where all turn results can be seen. Use `./view_turn.sh (turn number)` to more easily view each turn.
