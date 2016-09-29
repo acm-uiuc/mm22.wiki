@@ -5,3 +5,5 @@ After making sure everything works, you should start writing your own AI. First 
 Remember when running gamerunner, run `python2 gamerunner.py -c (Your AI folder Name in test-clients)`.
 
 ## Tips For When You Design Your AI
+
+Firstly, I would check out how the game works in **Rules of the Game**.
