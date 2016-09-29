@@ -11,3 +11,14 @@ The map is a **5x5** grid with 4 pillars as seen below.
 ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Map.png)
 
 ### Character Stats
+
+Each character has the following stats and what they represent:
+
+* Health - Same as any game ever!
+* Damage - This is the amount of damage done when using **Attack**
+* SpellPower - Increases the damage, healing of any casted spell
+* AttackRange - Attack Range, 0 is melee, 
+* Armor - Damage removed from **Attacks**
+* MovementSpeed - How many grids spaces can you move in one turn
+
+### How Abilities work!
