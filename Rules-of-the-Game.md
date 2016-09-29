@@ -35,14 +35,21 @@ Please See **Communicating with the Game Server** for specific info on how to wr
 ### How Abilities work!
 
 Abilities will look something like this,
-'
+
 "StatChanges": [{
+
     "Target": 1,
+
     "Attribute": "Stunned",
+
     "Change": -1,
+
     "Time": 1
+
         }],
+
 "CastTime"  : (Turns it takes to cast)
+
 "Cooldown"  : (Turns after it being casted to be ready to cast again),
+
 "Range"     : (How far can you cast the spell),
-'
