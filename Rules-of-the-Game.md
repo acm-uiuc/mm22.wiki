@@ -20,19 +20,20 @@ Each character has the following stats and what they represent:
 * AttackRange - Attack Range, 0 is melee, 
 * Armor - Damage removed from **Attacks**
 * MovementSpeed - How many grids spaces can you move in one turn
+* Stunned - If true, Unable to do any action
+* Silenced - If true, Unable to cast spells and interrupts current spell cast
+* Rooted - If true, Unable to move
 
 ### How Abilities work!
 
-`
-{   #1 melee stun 
-        "StatChanges": [{
-            "Target": 1,
-            "Attribute": "Stunned",
-            "Change": -1,
-            "Time": 1
+Abilities will look something like this,
+
+"StatChanges": [{
+    "Target": 1,
+    "Attribute": "Stunned",
+    "Change": -1,
+    "Time": 1
         }],
-        "CastTime"  : 0,
-        "Cooldown"  : 6,
-        "Range"     : 0,
-    },
-`
+"CastTime"  : (Turns it takes to cast)
+"Cooldown"  : (Turns after it being casted to be ready to cast again),
+"Range"     : (How far can you cast the spell),
