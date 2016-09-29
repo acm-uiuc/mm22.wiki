@@ -1,6 +1,6 @@
 This page will have just an overview of each class, for more specific detail, **see src\game\game_constants.py**.
 
-## Archer - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Archer1.png)
+## Archer - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Archer1.png)![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Archer2.png)
 
 * High Damage
 * High Range
