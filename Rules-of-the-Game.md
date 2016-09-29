@@ -24,6 +24,14 @@ Each character has the following stats and what they represent:
 * Silenced - If true, Unable to cast spells and interrupts current spell cast
 * Rooted - If true, Unable to move
 
+### How Character Actions Work!
+
+Please See **How to communicate with the server** for specific info on how to write the actions
+
+* Move - Character will move towards (for as much movement speed they have) a position or another target.
+* Attack - Character will attempt to attack another character
+* Cast
+
 ### How Abilities work!
 
 Abilities will look something like this,
