@@ -11,7 +11,7 @@ This page will have just an overview of each class, for more specific detail, **
 * Reduce Armor - Reduces the armor by 10 of a player for 4 turns
 * Sprint - Adds one to movement speed for 2 turns
 
-## Assassin - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Assassin1.png)
+## Assassin - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Assassin1.png)![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Assassin2.png)
 
 * Low Health
 * Low Armor
@@ -24,7 +24,7 @@ This page will have just an overview of each class, for more specific detail, **
 * Backstab - Instant attack for 200
 * Sprint - Adds one to movement speed for 2 turns
 
-## Druid - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Druid1.png)
+## Druid - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Druid1.png)![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Druid2.png)
 
 * High Health
 * Low Damage
@@ -38,7 +38,7 @@ This page will have just an overview of each class, for more specific detail, **
 * Armor Buff - Increase armor of another player
 * Root - Root a player in place
 
-## Enchanter - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Enchanter1.png)
+## Enchanter - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Enchanter1.png)![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Enchanter2.png)
 
 * Low Health
 * Low Damage
@@ -51,7 +51,7 @@ This page will have just an overview of each class, for more specific detail, **
 * Armor/Damage Buff - Increases the armor and damage of another player
 * Silence - Prevent another player from casting spells
 
-## Paladin - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Paladin1.png)
+## Paladin - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Paladin1.png)![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Paladin2.png)
 
 * High Heath
 * Low Damage
@@ -64,7 +64,7 @@ This page will have just an overview of each class, for more specific detail, **
 * Heal - Raise health of another player
 * Stun - Prevent a another player from doing actions for a short period
 
-## Sorcerer - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Sorcerer1.png)
+## Sorcerer - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Sorcerer1.png)![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Sorcerer2.png)
 
 * High Damage
 * Low Health
@@ -75,7 +75,7 @@ This page will have just an overview of each class, for more specific detail, **
 * Damage buff - Raise this characters spell damage
 * Fireball - Long cast time large damage spell
 
-## Warrior - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Warrior1.png)
+## Warrior - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Warrior1.png)![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Warrior2.png)
 
 * High Health
 * High Damage
@@ -87,7 +87,7 @@ This page will have just an overview of each class, for more specific detail, **
 * Stun - Stun a player for a short time
 * Armor Buff - Increase this chracters armor
 
-## Wizard - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Wizard1.png)
+## Wizard - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Wizard1.png)![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Wizard2.png)
 
 * Low Armor
 
