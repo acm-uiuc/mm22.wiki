@@ -22,3 +22,15 @@ Each character has the following stats and what they represent:
 * MovementSpeed - How many grids spaces can you move in one turn
 
 ### How Abilities work!
+
+`{   #1 melee stun 
+        "StatChanges": [{
+            "Target": 1,
+            "Attribute": "Stunned",
+            "Change": -1,
+            "Time": 1
+        }],
+        "CastTime"  : 0,
+        "Cooldown"  : 6,
+        "Range"     : 0,
+    },`
