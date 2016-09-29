@@ -16,12 +16,12 @@ Each character has the following stats and what they represent:
 
 * Health - Same as any game ever!
 * Damage - This is the amount of damage done when using **Attack**
-* SpellPower - Increases the damage, healing of any casted spell
+* SpellPower - Increases the damage, healing of any *Cast*
 * AttackRange - Attack Range, 0 is melee, 
 * Armor - Damage removed from **Attacks**
 * MovementSpeed - How many grids spaces can you move in one turn
 * Stunned - If true, Unable to do any action
-* Silenced - If true, Unable to cast spells and interrupts current spell cast
+* Silenced - If true, Unable to *cast* spells and interrupts current spell cast
 * Rooted - If true, Unable to move
 
 ### How Character Actions Work!
