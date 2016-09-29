@@ -6,4 +6,4 @@ Remember when running gamerunner, run `python2 gamerunner.py -c (Your AI folder 
 
 ## Tips For When You Design Your AI
 
-Firstly, I would check out how the game works in **Rules of the Game**. Then check out 
+Firstly, I would check out how the game works in **Rules of the Game**. Then check out **Character Descriptions** to start thinking of what kind of team and strategy you want to use.
