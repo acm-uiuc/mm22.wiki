@@ -28,14 +28,14 @@ Each character has the following stats and what they represent:
 
 Please See **Communicating with the Game Server** for specific info on how to write the actions
 
-* Move - Character will move towards (for as much movement speed they have) a position or another target.
+* Move - Character will move towards (for as much movement speed they have) a position or a target.
 * Attack - Character will attempt to attack another character. Must be not stunned and in range.
 * Cast - Character will attempt to cast a spell. Must be neither stunned or silenced and in range.
 
 ### How Abilities work!
 
 Abilities will look something like this,
-
+'
 "StatChanges": [{
     "Target": 1,
     "Attribute": "Stunned",
@@ -45,3 +45,4 @@ Abilities will look something like this,
 "CastTime"  : (Turns it takes to cast)
 "Cooldown"  : (Turns after it being casted to be ready to cast again),
 "Range"     : (How far can you cast the spell),
+'
