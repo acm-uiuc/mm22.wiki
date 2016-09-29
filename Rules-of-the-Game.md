@@ -23,7 +23,8 @@ Each character has the following stats and what they represent:
 
 ### How Abilities work!
 
-`{   #1 melee stun 
+`
+{   #1 melee stun 
         "StatChanges": [{
             "Target": 1,
             "Attribute": "Stunned",
@@ -33,4 +34,5 @@ Each character has the following stats and what they represent:
         "CastTime"  : 0,
         "Cooldown"  : 6,
         "Range"     : 0,
-    },`
+    },
+`
