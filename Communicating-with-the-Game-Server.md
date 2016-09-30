@@ -43,6 +43,8 @@ or
 
 ## Character json
 
+This is an example of what a character json will look like
+
             "Characters": [
                 {
                     "ClassId": "Druid",
@@ -66,7 +68,10 @@ or
                         "4": 0,
                         "13": 0
                     },
-                    "Casting": null,
+                    "Casting": {
+                        "AbilityId": 3,
+                        "CurrentCastTime": 1
+                    },
                     "Name": "Druid",
                     "Attributes": {
                         "AttackRange": 1,
