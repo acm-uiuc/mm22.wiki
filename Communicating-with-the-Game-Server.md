@@ -1,3 +1,5 @@
+## Message Structure
+
 The first message your AI should send looks like the following:
 
     {"TeamName": 'Name of your team',
@@ -9,12 +11,14 @@ In return, you will be sent
 
     {"Id": 'id number for your team',
      "TeamName": 'Name of your team',
-     "Characters": ["list of character jsons (see character for more info)"]}
+     "Characters": ["list of character jsons (see below for more info)"]}
 
 Every message sent by your AI afterwards should be in the following format:
 
     {"TeamName": 'id number for your team',
      "Actions": ["list of actions"]}
+
+## Actions
 
 There are different kinds of action jsons:
 
