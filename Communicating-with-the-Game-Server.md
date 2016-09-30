@@ -40,3 +40,50 @@ or
      "Action": "Cast",
      "TargetId": (id of character to cast spell)",
      "AbilityId": (id of the spell to cast)}
+
+## Character json
+
+            "Characters": [
+                {
+                    "ClassId": "Druid",
+                    "Debuffs": [
+                        {
+                            "Attribute": "Stunned",
+                            "Target": 1,
+                            "Change": -1,
+                            "Time": 0
+                        },
+                        {
+                            "Attribute": "Armor",
+                            "Target": 1,
+                            "Change": -10,
+                            "Time": 4
+                        }
+                    ],
+                    "Abilities": {
+                        "0": 7,
+                        "3": 0,
+                        "4": 0,
+                        "13": 0
+                    },
+                    "Casting": null,
+                    "Name": "Druid",
+                    "Attributes": {
+                        "AttackRange": 1,
+                        "MovementSpeed": 1,
+                        "SpellPower": 0,
+                        "Health": 1000,
+                        "Rooted": 0,
+                        "Stunned": -1,
+                        "Silenced": 0,
+                        "Armor": 20,
+                        "MaxHealth": 1000,
+                        "Damage": 60
+                    },
+                    "Position": [
+                        2,
+                        2
+                    ],
+                    "Buffs": [],
+                    "Id": 1
+                },
