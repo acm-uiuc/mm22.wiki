@@ -1,4 +1,4 @@
-First message your AI should send looks like the following:
+The first message your AI should send looks like the following:
 
     {"TeamName": 'Name of your team',
      "Classes": [{ "CharacterName":  "Name of your character", "ClassId": "classId"},
@@ -11,7 +11,7 @@ In return, you will be sent
      "TeamName": 'Name of your team',
      "Characters": ["list of character jsons (see character for more info)"]}
 
-Every other message after should be in the following format
+Every message sent by your AI afterwards should be in the following format:
 
     {"TeamName": 'id number for your team',
      "Actions": ["list of actions"]}
@@ -36,4 +36,3 @@ or
      "Action": "Cast",
      "TargetId": (id of character to cast spell)",
      "AbilityId": (id of the spell to cast)}
-
