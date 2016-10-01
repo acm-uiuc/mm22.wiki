@@ -1,6 +1,6 @@
 ## Setting up your AI
 
-After making sure everything works, you should start writing your own AI. Inside mm22/clients you'll find a directory called "default". Make a copy of "default" and rename it. You'll write all of your code in the file "test_client.py" within that new directory.
+After making sure everything works, you should start writing your own AI. Inside mm22/clients you'll find a directory called "default". Make a copy of "default" and rename it. You'll write all of your code in the file "client.py" within that new directory.
 
 When running gamerunner, run `python2 gamerunner.py -c [NAME], where NAME is whatever you called your copy of "default".
 
