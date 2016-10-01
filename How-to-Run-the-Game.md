@@ -4,3 +4,5 @@ Just to start off, you should run `python2 gamerunner.py`, this will run the gam
 
 When you create your own AI, you will be using `python2 gamerunner.py -c (your client folder name in /clients)`. Any other options please see `python2 gamerunner.py -h`
 
+If you want to test two clients against each other, -c defines a client, so you can just run gamerunner with two clients, like so:
+`python gamerunner.py -c default -c python`
