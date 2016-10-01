@@ -63,7 +63,7 @@ This is an example of what a character json will look like
                         }
                     ],
                     "Abilities": {
-                        "0": 7,
+                        "0": 7, # 7 turn cooldown!
                         "3": 0,
                         "4": 0,
                         "13": 0
