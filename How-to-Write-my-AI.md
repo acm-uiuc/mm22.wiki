@@ -14,14 +14,14 @@ The processTurn function is where all of your AI's logic is implemented. Using t
 
 Here is a small list of helper function for you! The rest you will have to write your own code!
 
-* **How can I check if my character is in attack range**
+* **How can I check if my character is in attack range?**
 
 There is a function in character called `in_range_of(self, target, map)`
 
-* **How can I check if my character is in ability attack range**
+* **How can I check if my character is in ability attack range?**
 
 There is a function in character called `in_ability_range_of(self, target, map, ability_id)`
 
-* **How can I check if my character can use a certain ability.
+* **How can I check if my character can use a certain ability?**
 
 There is a function in character called `can_use_ability`
