@@ -73,7 +73,7 @@ This page will have just an overview of each class, for more specific detail, **
 
 * Crowd Control Break - Removes Stunned, Silenced, Rooted
 * Damage buff - Raise this characters spell damage
-* Fireball - Long cast time large damage spell
+* Corruption - Long cast time large damage spell
 
 ## Warrior - ![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Warrior1.png)![](https://github.com/acm-uiuc/mm22/blob/master/src/webVis/assets/Warrior2.png)
 
