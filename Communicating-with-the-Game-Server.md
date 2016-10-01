@@ -30,7 +30,7 @@ or
 
     {"CharacterId": "id of character doing action",
      "Action": "Move",
-     "Position": (tuple of x, y position)}
+     "Location": (tuple of x, y position)}
 
 ### Attack
     {"CharacterId": "id of character doing action",
