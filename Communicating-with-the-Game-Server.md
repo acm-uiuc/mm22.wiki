@@ -27,6 +27,7 @@ There are different kinds of action jsons:
      "Action": "Move",
      "TargetId": (id of character to move to)}
 or
+
     {"CharacterId": "id of character doing action",
      "Action": "Move",
      "Position": (tuple of x, y position)}
