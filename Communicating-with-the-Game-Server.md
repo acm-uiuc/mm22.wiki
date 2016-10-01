@@ -25,7 +25,7 @@ There are different kinds of action jsons:
 ### Move
     {"CharacterId": "id of character doing action",
      "Action": "Move",
-     "TargetId": (id of character to cast spell)}
+     "TargetId": (id of character to move to)}
 or
     {"CharacterId": "id of character doing action",
      "Action": "Move",
